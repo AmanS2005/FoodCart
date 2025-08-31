@@ -1,0 +1,47 @@
+# Django app specific
+*.pyc
+__pycache__/
+migrations/__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Local development
+local_settings.py
+.env
+.env.local
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
